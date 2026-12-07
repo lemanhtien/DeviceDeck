@@ -57,6 +57,21 @@ For another MCP client, add this configuration.
 }
 ```
 
+### MCP only, without the app
+
+If you don't need the window, install just the MCP server: download
+`devicedeck-mcp-<version>-macos-arm64.zip` from the
+[latest release](https://github.com/lemanhtien/DeviceDeck/releases/latest), unzip it anywhere, and
+point your agent at it:
+
+```sh
+claude mcp add --scope user devicedeck -- /path/to/devicedeck-mcp/bin/devicedeck mcp
+```
+
+It is the same server the app carries, signed and notarized. `bin/devicedeck doctor` checks the setup.
+Approvals happen in the app, so without it risky actions on a real iPhone are refused; simulators and
+emulators are not affected.
+
 ## What works where
 
 | Feature | iOS Simulator | Real iPhone | Android emulator |
