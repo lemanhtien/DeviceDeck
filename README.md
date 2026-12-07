@@ -38,14 +38,25 @@ Requires macOS 26 on Apple silicon. Simulators need Xcode; Android emulators nee
 
 ## Connect an agent
 
-For Claude Code, run
+Device Deck's MCP server works with any MCP client: a stdio server whose command is
+`/Applications/Device Deck.app/Contents/Helpers/devicedeck` with the argument `mcp`.
 
+The easiest way is **Settings › Agents › Connect an Agent** in the app (or `devicedeck connect --list`
+in Terminal). It shows what it will change before writing anything.
+
+**Claude Code**
 ```sh
 claude mcp add --scope user devicedeck -- "/Applications/Device Deck.app/Contents/Helpers/devicedeck" mcp
 ```
 
-For another MCP client, add this configuration.
+**Codex** (`~/.codex/config.toml`)
+```toml
+[mcp_servers.devicedeck]
+command = "/Applications/Device Deck.app/Contents/Helpers/devicedeck"
+args = ["mcp"]
+```
 
+**Cursor** (`~/.cursor/mcp.json`), and most other MCP clients
 ```json
 {
   "mcpServers": {
@@ -57,6 +68,8 @@ For another MCP client, add this configuration.
 }
 ```
 
+Gemini CLI, VS Code with GitHub Copilot, Claude Desktop and Zed are set up from the same Settings pane.
+
 ### MCP only, without the app
 
 If you don't need the window, install just the MCP server: download
@@ -65,7 +78,7 @@ If you don't need the window, install just the MCP server: download
 point your agent at it:
 
 ```sh
-claude mcp add --scope user devicedeck -- /path/to/devicedeck-mcp/bin/devicedeck mcp
+/path/to/devicedeck-mcp/bin/devicedeck connect --list
 ```
 
 It is the same server the app carries, signed and notarized. `bin/devicedeck doctor` checks the setup.
