@@ -33,6 +33,8 @@ Requires macOS 26 on Apple silicon. Simulators need Xcode; Android emulators nee
 - **Simulators without Xcode's UI:** create, start, shut down and delete iOS Simulators from the sidebar.
 - **Network:** record an app's HTTP(S) requests, slow the connection down or cut it, export HAR.
 - **Safe on a real iPhone:** risky agent actions, such as installing an app, wait for your approval.
+- **View inspection:** browse an app's view hierarchy in 3D and edit view properties live. The app
+  being inspected must include [LookinServer](https://github.com/QMUI/LookinServer).
 
 ## Connect an agent
 
@@ -64,3 +66,25 @@ For another MCP client, add this configuration.
 | Separate device window | Yes | No | Yes |
 
 To use a real iPhone, pair it with your Mac and enable Developer Mode.
+
+## Notes
+
+- Simulators need Xcode. Android emulators need the Android SDK (emulator and platform-tools).
+- View inspection needs [LookinServer](https://github.com/QMUI/LookinServer) in your app (debug builds).
+- Network capture works on simulators and emulators. It installs Device Deck's own local certificate
+  authority on the simulator or emulator being captured.
+- Real Android phones are not supported.
+
+## Acknowledgements
+
+Device Deck builds on these open-source projects:
+
+- [idevice](https://github.com/jkcoxson/idevice) (MIT): talking to real iPhones.
+- [idb](https://github.com/facebook/idb) (MIT): simulator input and accessibility code is adapted from it.
+- [AXe](https://github.com/cameroncooke/AXe) (MIT): the iPhone Duo hinge control is adapted from it.
+- [scrcpy](https://github.com/Genymobile/scrcpy) (Apache-2.0): its server is bundled for Android screen
+  and input.
+- [LookinServer](https://github.com/QMUI/LookinServer): Device Deck speaks its protocol for view inspection.
+- [Sparkle](https://sparkle-project.org) (MIT): app updates.
+- Rust crates including [tokio](https://tokio.rs), [rustls](https://github.com/rustls/rustls) and
+  [h2](https://github.com/hyperium/h2).
