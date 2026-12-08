@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Device Deck</title>
+    <link>https://github.com/lemanhtien/DeviceDeck</link>
+    <description>Device Deck updates</description>
+    <language>en</language>
+    <item>
+      <title>Device Deck 1.35</title>
+      <pubDate>Tue, 08 Dec 2026 07:09:33 GMT</pubDate>
+      <sparkle:version>202612080033</sparkle:version>
+      <sparkle:shortVersionString>1.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Device Deck 1.35 — signed and notarized, Apple silicon, macOS 26 or later.
+
+- **Connect an Agent**: Settings › Agents sets up Claude Code, Codex, Gemini CLI, Cursor, VS Code, Claude Desktop and Zed, and shows what it will change first. `devicedeck connect --list` does the same from Terminal.
+- **Updates**: Device Deck now updates itself from this repository.
+- **Acknowledgements**: third-party notices are included in the app.
+- New app icon.
+
+**Install**: unzip `DeviceDeck.zip` and move **Device Deck** to Applications.
+`devicedeck-mcp-1.35-macos-arm64.zip` is the MCP server on its own, without the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.35.0/DeviceDeck.zip" length="26496670" type="application/octet-stream" sparkle:edSignature="EQgvuYp3md1Gp7oE4f5wTKugMqM6MZKAvjtR4ZRsxY+2jhVr+/NHP7ynCbarJXgl9N8Yt4A143TMxxIkk+rdDA=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: gDlQl2y9RKX26nZYy2oKGt1Sb388hPra98YlUf+FcfzsGOIkuc1k/nVbPtk57h6vmNWPAS+W22WJYQTsKskSDA==
+length: 1840
+-->
