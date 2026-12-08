@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.38</title>
+      <pubDate>Tue, 08 Dec 2026 12:41:47 GMT</pubDate>
+      <sparkle:version>202612082039</sparkle:version>
+      <sparkle:shortVersionString>1.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Device Deck 1.38 — signed and notarized, Apple silicon, macOS 26 or later.
+
+- **Smoother simulator mirror**: the Info tab no longer makes the picture stutter, and frames are captured at a steadier pace.
+
+**Install**: unzip `DeviceDeck.zip` and move **Device Deck** to Applications, or use Check for Updates… in the app.
+`devicedeck-mcp-1.38-macos-arm64.zip` is the MCP server on its own, without the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.38.0/DeviceDeck.zip" length="26535643" type="application/octet-stream" sparkle:edSignature="WcL30IoLqNtdVNKSmGXsMfIs0//OJuOUgeyrQHh7uQjpfM/R3jmQH1Gydy0JLPgFMR8TZyEokglNj3clga1WCw=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.37</title>
       <pubDate>Tue, 08 Dec 2026 08:47:07 GMT</pubDate>
       <sparkle:version>202612081638</sparkle:version>
@@ -55,6 +69,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: y3o3GDZjkvADGtpkbidczQ0Jwu9oAhZChn2yE7MoAsJQ8d8FXs8lGstfj9pAPhAHua8ULr40+CSyK5mIYmumCg==
-length: 4080
+edSignature: rwbmWd/AjnPXBiz8fXd0RMTp8U2onJR5/lvPmt1by2BkB2w1f77OvVaVVE/9gpOrPHEBZzHakG3Em9JOFIPOAw==
+length: 5137
 -->
