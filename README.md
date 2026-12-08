@@ -116,3 +116,7 @@ Device Deck builds on these open-source projects:
 - [Sparkle](https://sparkle-project.org) (MIT): app updates.
 - Rust crates including [tokio](https://tokio.rs), [rustls](https://github.com/rustls/rustls) and
   [h2](https://github.com/hyperium/h2).
+
+## Licence
+
+Free to use, for personal or commercial work. Not open source; see [LICENSE.md](LICENSE.md).
