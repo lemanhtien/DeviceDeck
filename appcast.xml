@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.37</title>
+      <pubDate>Tue, 08 Dec 2026 08:47:07 GMT</pubDate>
+      <sparkle:version>202612081638</sparkle:version>
+      <sparkle:shortVersionString>1.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Device Deck 1.37 — signed and notarized, Apple silicon, macOS 26 or later.
+
+- **iPhone Duo (real device)**: the mirror now shows whichever screen is lit, open or closed. Before, an open Duo stayed on "Connecting…".
+
+**Install**: unzip `DeviceDeck.zip` and move **Device Deck** to Applications.
+`devicedeck-mcp-1.37-macos-arm64.zip` is the MCP server on its own, without the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.37.0/DeviceDeck.zip" length="26503079" type="application/octet-stream" sparkle:edSignature="hz/AxuAe7uEms3txHN/lXnOnNo+fJ26j32UNpxVuhklkp76sitAfm2Rapq352FgAF7sgoOdP+FLl20q5VCAWBg=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.36</title>
       <pubDate>Tue, 08 Dec 2026 08:31:45 GMT</pubDate>
       <sparkle:version>202612081626</sparkle:version>
@@ -41,6 +55,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: l5CZlshFpx/CYuymAiid0RwWrdL5JZCcYj2gReOLpWO4H8fpnJKjdPOe4M/Pakxj2fhrDxdybcplrEFsepg7AA==
-length: 3049
+edSignature: y3o3GDZjkvADGtpkbidczQ0Jwu9oAhZChn2yE7MoAsJQ8d8FXs8lGstfj9pAPhAHua8ULr40+CSyK5mIYmumCg==
+length: 4080
 -->
