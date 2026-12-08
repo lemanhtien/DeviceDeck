@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.36</title>
+      <pubDate>Tue, 08 Dec 2026 08:31:45 GMT</pubDate>
+      <sparkle:version>202612081626</sparkle:version>
+      <sparkle:shortVersionString>1.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Device Deck 1.36 — signed and notarized, Apple silicon, macOS 26 or later.
+
+- **Report a Bug** now opens a pre-filled issue in this repository. Only versions and device types are filled in; attachments are your choice.
+- **Connect an Agent**: Settings › Agents sets up Claude Code, Codex, Gemini CLI, Cursor, VS Code, Claude Desktop and Zed.
+- Device Deck updates itself from this repository.
+
+**Install**: unzip `DeviceDeck.zip` and move **Device Deck** to Applications.
+`devicedeck-mcp-1.36-macos-arm64.zip` is the MCP server on its own, without the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.36.0/DeviceDeck.zip" length="26523908" type="application/octet-stream" sparkle:edSignature="qSy/G+bf+uIsDT+AdgIdo9wme7Vpcrf+QRvSqGyQmcxN3ZtKb0pY6HnW7DlQ/nI11KYYD9jUaR9+APe4WU7gBg=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.35</title>
       <pubDate>Tue, 08 Dec 2026 07:09:33 GMT</pubDate>
       <sparkle:version>202612080033</sparkle:version>
@@ -25,6 +41,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gDlQl2y9RKX26nZYy2oKGt1Sb388hPra98YlUf+FcfzsGOIkuc1k/nVbPtk57h6vmNWPAS+W22WJYQTsKskSDA==
-length: 1840
+edSignature: l5CZlshFpx/CYuymAiid0RwWrdL5JZCcYj2gReOLpWO4H8fpnJKjdPOe4M/Pakxj2fhrDxdybcplrEFsepg7AA==
+length: 3049
 -->
