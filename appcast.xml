@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.40</title>
+      <pubDate>Tue, 08 Dec 2026 16:20:21 GMT</pubDate>
+      <sparkle:version>202612090018</sparkle:version>
+      <sparkle:shortVersionString>1.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What's new in 1.40
+
+**Real iPhone Duo**
+- You can control the phone while it is open: clicks, swipes and agent taps now reach the inner screen. Before, touches only reached the cover screen.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If you already have Device Deck, choose **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.40.0/DeviceDeck.zip" length="26801010" type="application/octet-stream" sparkle:edSignature="E7D7ZwDjGwX2ZFjFK3QuZrgjwlo8UhjyyHdGUv2aDfm3gIfW5CifdDY7LtniNwlRTX6aTnHSZGftK9LvRPy4BQ=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.39</title>
       <pubDate>Tue, 08 Dec 2026 15:54:42 GMT</pubDate>
       <sparkle:version>202612082352</sparkle:version>
@@ -91,6 +107,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: if2lxIkteMrfxNIX6PjO20YyURBOEsnd0RL8VNg4I+zm8yeXNN4XRL5xmoAAb6XV8m4zFZoXSoVkfO8erT7SAw==
-length: 6463
+edSignature: ijsuitrpi4T3hGE7BOtYm5GvuDfPKWtlf742FSErXFo3qAQw6euFYGtCfFH9MX9AJQG/ZxWU1h6tVYWvnIgyAA==
+length: 7473
 -->
