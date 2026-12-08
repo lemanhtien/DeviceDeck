@@ -7,6 +7,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.39</title>
+      <pubDate>Tue, 08 Dec 2026 15:54:42 GMT</pubDate>
+      <sparkle:version>202612082352</sparkle:version>
+      <sparkle:shortVersionString>1.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What's new in 1.39
+
+**iPhone Duo simulator**
+- Folding no longer leaves the simulator on its Lock Screen or asleep.
+- A click on a posture plays one smooth fold instead of a series of steps.
+- If the simulator comes up dark or turned after a fold, Device Deck recovers it.
+
+**Real iPhone Duo**
+- The mirror follows the phone when you fold and unfold it: the cover screen when closed, the inner screen, upright, when open.
+- Touch input on the inner screen is new and may be off; please report what you see.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If you already have Device Deck, choose **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.39.0/DeviceDeck.zip" length="26744464" type="application/octet-stream" sparkle:edSignature="ON1d9OJbbtJHV41Hf2Y5oH7BcM6ELUW4O4ItorjTHwtMqbHYdlbFXAKviR+ut8e8kYBlYLHetNh8VcB7O1gtAQ=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.38</title>
       <pubDate>Tue, 08 Dec 2026 12:41:47 GMT</pubDate>
       <sparkle:version>202612082039</sparkle:version>
@@ -69,6 +91,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rwbmWd/AjnPXBiz8fXd0RMTp8U2onJR5/lvPmt1by2BkB2w1f77OvVaVVE/9gpOrPHEBZzHakG3Em9JOFIPOAw==
-length: 5137
+edSignature: if2lxIkteMrfxNIX6PjO20YyURBOEsnd0RL8VNg4I+zm8yeXNN4XRL5xmoAAb6XV8m4zFZoXSoVkfO8erT7SAw==
+length: 6463
 -->
