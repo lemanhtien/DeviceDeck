@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.42</title>
+      <pubDate>Wed, 09 Dec 2026 08:20:48 GMT</pubDate>
+      <sparkle:version>202612091617</sparkle:version>
+      <sparkle:shortVersionString>1.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.42
+
+- **Access code:** Device Deck asks for an access code the first time it is opened. Enter it once; later launches and updates do not ask again. The MCP server is not affected.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.42.0/DeviceDeck.zip" length="26816246" type="application/octet-stream" sparkle:edSignature="QRUikJCUw75Xu/Ped8RFm2309z4lgFHc/IRiVKEWh2PwByt1gux2vj8Qh6Go46mP5Xcx2FpDO9ms3VOppCQ/BA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.41</title>
       <pubDate>Wed, 09 Dec 2026 07:09:46 GMT</pubDate>
       <sparkle:version>202612091506</sparkle:version>
@@ -122,6 +137,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tCKwhAwCCcn7kE2aildxlir2xL/6K95lxOECTS+WI6E7RITdIjiRZucrXIoGYtaQEmfdpnXnogkRwAQWcRHVBw==
-length: 8516
+edSignature: UtiBoXGYukuv4wHTPOr76ROrLqXiIArUl2sso0L5VlKlYHIB7fU/QLojNYWmgzajZjcwqG3wILL0eY8FdmBwDg==
+length: 9497
 -->
