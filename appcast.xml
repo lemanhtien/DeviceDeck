@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.47</title>
+      <pubDate>Wed, 09 Dec 2026 14:50:16 GMT</pubDate>
+      <sparkle:version>202612092248</sparkle:version>
+      <sparkle:shortVersionString>1.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.47
+
+- **Canvases:** put several simulators and emulators side by side in one window, all live at the same time. Click a device to select it; the pointer acts on the device under it and the keyboard on the selected one, and the control bar and Device menu follow the selection.
+- **Arrange freely:** drag a device by its name tag, resize it by its corner grip, pan and zoom the canvas, or choose View › Arrange Devices to tidy everything into view. New devices land in a free spot.
+- **Several canvases:** create them with Window › New Canvas and add devices from a device's context menu or Window › Add to Canvas. Canvases are saved and come back as you left them.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.47.0/DeviceDeck.zip" length="27554633" type="application/octet-stream" sparkle:edSignature="1VvDfdK4LudeoovNpXWg2v+VifSpcmR25ZWGIIymRUQAs1H5PBH+mbchLEO475rzW+W7EoxoNGQz/at9cab8Cg=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.46</title>
       <pubDate>Wed, 09 Dec 2026 14:02:05 GMT</pubDate>
       <sparkle:version>202612092159</sparkle:version>
@@ -200,6 +217,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xQPhAJWyWRAc8ABCMmKhtBu4x7EbngGbUHSk0Rz9CNKtlfCMwD78hgf5yK07RIUE3doHjCNCHNxZ2S91TwmBDw==
-length: 14127
+edSignature: XhW9/K0/7ZP+5tDGc2CCVt1iWlV+57nYHSksM9A/JnzF2HHmf+zMpZ8uTbJ5CUZ+ueApnf8Pj4ELaEu2LpqABw==
+length: 15599
 -->
