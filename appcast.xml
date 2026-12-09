@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.46</title>
+      <pubDate>Wed, 09 Dec 2026 14:02:05 GMT</pubDate>
+      <sparkle:version>202612092159</sparkle:version>
+      <sparkle:shortVersionString>1.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.46
+
+- **iPhone Duo simulators, several tools at once:** the app and every agent's MCP server now fold and rotate a Duo simulator through one shared connection, so a command from one is no longer ignored while another has just used the hinge or rotated, and commands no longer pay for a new connection each time.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.46.0/DeviceDeck.zip" length="27186672" type="application/octet-stream" sparkle:edSignature="YWRt77XXdgHYf5AOFrDy4CrzOpEb8I0kCsV06mT2Wc5a6rZ9P4eiNAtgwQPD71U5jq/eB5JklheYYqMw7a2qDA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.45</title>
       <pubDate>Wed, 09 Dec 2026 09:54:25 GMT</pubDate>
       <sparkle:version>202612091751</sparkle:version>
@@ -185,6 +200,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WnXKIMFSCXFwAUm9n5S+ggnK6tYGIpv9X2vAAS9KWONyyZTm9xQwP8+OYK2RNTQFBfV/omNGPaDvP68sGanyCA==
-length: 13014
+edSignature: xQPhAJWyWRAc8ABCMmKhtBu4x7EbngGbUHSk0Rz9CNKtlfCMwD78hgf5yK07RIUE3doHjCNCHNxZ2S91TwmBDw==
+length: 14127
 -->
