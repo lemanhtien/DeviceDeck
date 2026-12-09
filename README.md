@@ -27,9 +27,12 @@ Requires macOS 26 on Apple silicon. Simulators need Xcode; Android emulators nee
 ## Features
 
 - **For coding agents (MCP):** an agent reads the screen as an accessibility tree, taps a control by its
-  label, enters text, launches apps, and checks the result with a screenshot or the logs.
+  label, enters text, launches apps, and checks the result with a screenshot or the logs. It can record
+  the screen and have the recording checked for hitches, flashes and blank frames.
 - **For you:** click, swipe and type on the live device screen from the Mac, with the usual buttons,
-  rotation, screenshots and recordings. Several simulators or emulators can be open side by side.
+  rotation, screenshots and recordings.
+- **Canvases:** put several simulators and emulators side by side in one window, all live at once. Drag,
+  resize and zoom them, and control each one in place.
 - **Simulators without Xcode's UI:** create, start, shut down and delete iOS Simulators from the sidebar.
 - **Network:** record an app's HTTP(S) requests, slow the connection down or cut it, export HAR.
 - **Safe on a real iPhone:** risky agent actions, such as installing an app, wait for your approval.
