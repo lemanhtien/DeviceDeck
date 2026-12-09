@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.45</title>
+      <pubDate>Wed, 09 Dec 2026 09:54:25 GMT</pubDate>
+      <sparkle:version>202612091751</sparkle:version>
+      <sparkle:shortVersionString>1.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.45
+
+- **Rotation responds at once:** the device starts turning the moment you choose Rotate Left or Rotate Right, instead of waiting for the simulator to report its new orientation. On an iPhone Duo simulator that wait could be one to two seconds.
+- **Faster rotate command:** the simulator itself also receives the rotation sooner.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.45.0/DeviceDeck.zip" length="27080507" type="application/octet-stream" sparkle:edSignature="0jB+9Q06P4RNs3KWv5ioVPI5tjuPFOyOqWCwtTb7RrkzdUJDAAOSomXAyhENQJ37HToXqZGqZh1SX3XPScuBDw=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.44</title>
       <pubDate>Wed, 09 Dec 2026 09:27:29 GMT</pubDate>
       <sparkle:version>202612091724</sparkle:version>
@@ -169,6 +185,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: F+X3e75mZepa0myompK9yq3ONdUEu4Ln9R5/s5VPrkME5fxx0GcnGrsftjlY+jKOXNIhB4zYFIYxe2Ll8KKeCA==
-length: 11880
+edSignature: WnXKIMFSCXFwAUm9n5S+ggnK6tYGIpv9X2vAAS9KWONyyZTm9xQwP8+OYK2RNTQFBfV/omNGPaDvP68sGanyCA==
+length: 13014
 -->
