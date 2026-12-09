@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.41</title>
+      <pubDate>Wed, 09 Dec 2026 07:09:46 GMT</pubDate>
+      <sparkle:version>202612091506</sparkle:version>
+      <sparkle:shortVersionString>1.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.41
+
+- **Rotate with ⌘← and ⌘→:** Rotate Left and Rotate Right now use the same shortcuts as Simulator.app (they were ⌥⌘← and ⌥⌘→). While you type in one of Device Deck's own text fields, the two keys still move the caret.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.41.0/DeviceDeck.zip" length="26802246" type="application/octet-stream" sparkle:edSignature="IyhMdw3ULEuHGViOkF+bLbxaRv4uJaZpFC4daQZGc7SYyufFjaz8chpu3oUo/6gr1sunuC3tBmZgsukWUOAXAA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.40</title>
       <pubDate>Tue, 08 Dec 2026 16:20:21 GMT</pubDate>
       <sparkle:version>202612090018</sparkle:version>
@@ -107,6 +122,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ijsuitrpi4T3hGE7BOtYm5GvuDfPKWtlf742FSErXFo3qAQw6euFYGtCfFH9MX9AJQG/ZxWU1h6tVYWvnIgyAA==
-length: 7473
+edSignature: tCKwhAwCCcn7kE2aildxlir2xL/6K95lxOECTS+WI6E7RITdIjiRZucrXIoGYtaQEmfdpnXnogkRwAQWcRHVBw==
+length: 8516
 -->
