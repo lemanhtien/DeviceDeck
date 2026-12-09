@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.48</title>
+      <pubDate>Wed, 09 Dec 2026 16:15:58 GMT</pubDate>
+      <sparkle:version>202612100013</sparkle:version>
+      <sparkle:shortVersionString>1.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Network window: readable bodies, faster
+
+- **Pretty view:** JSON request and response bodies now open as indented, coloured text instead of an outline. Key order, duplicate keys and number formatting are kept exactly as sent. Switch between **Pretty**, **Raw** and **Tree**; the choice is remembered.
+- **More body types:** XML is indented, HTML is coloured, form and multipart bodies show as fields, JSON lines are formatted one record at a time, and JSON sent as plain text is detected. Invalid JSON is shown as sent, with the line and column of the problem.
+- **Body tools:** Wrap, Find (⌘F), Load Full Body, Save, and a Copy menu (body, formatted body, URL, cURL, the whole request or response). Right-click a header to copy it.
+- **Faster:** filtering stays responsive with tens of thousands of requests, selecting a request no longer blanks the detail panes while it loads, and very large bodies open without freezing the window.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.48.0/DeviceDeck.zip" length="27743648" type="application/octet-stream" sparkle:edSignature="RO1UyNaW2TcnzM4MMkdljZxmO+jGSElVlU4vT1hO0ihplv0p+4rdY9NgRHJKv9TlS/Gn/N1vS4bmNwyQYPssCQ=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.47</title>
       <pubDate>Wed, 09 Dec 2026 14:50:16 GMT</pubDate>
       <sparkle:version>202612092248</sparkle:version>
@@ -217,6 +235,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XhW9/K0/7ZP+5tDGc2CCVt1iWlV+57nYHSksM9A/JnzF2HHmf+zMpZ8uTbJ5CUZ+ueApnf8Pj4ELaEu2LpqABw==
-length: 15599
+edSignature: U/jZZN6m5PqwUhOdnQ+pyPHS2IQzkbVyGqxU2ikOrSjDNusc4TbugpaV7EB2T1Ff/SBku00BF0OuC+DNPrTZDQ==
+length: 17315
 -->
