@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.43</title>
+      <pubDate>Wed, 09 Dec 2026 08:29:07 GMT</pubDate>
+      <sparkle:version>202612091626</sparkle:version>
+      <sparkle:shortVersionString>1.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.43
+
+- **Smooth rotation:** rotating a simulator now turns the whole device into place, always in the direction you chose, instead of jumping to the new orientation.
+- **iPhone Duo:** the posture buttons (closed, half open, open) turn with the device.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.43.0/DeviceDeck.zip" length="26898611" type="application/octet-stream" sparkle:edSignature="Ub+ouYhU6QiMbotRBj/eSKsx4Kqp8UliYKprwQaTj4pLU52T+6Wob0oGIUxlZJ0t+FrBo3zpIHrPlbqN6njiAA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.42</title>
       <pubDate>Wed, 09 Dec 2026 08:20:48 GMT</pubDate>
       <sparkle:version>202612091617</sparkle:version>
@@ -137,6 +153,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UtiBoXGYukuv4wHTPOr76ROrLqXiIArUl2sso0L5VlKlYHIB7fU/QLojNYWmgzajZjcwqG3wILL0eY8FdmBwDg==
-length: 9497
+edSignature: ceFRnlT79uvBrpp4foNs3gnF4xb3Qo1gXUHLSi994k1As9MgRyLIMy544H9RHaXJ0bpn2GvWQzbI+w2FmV7uAQ==
+length: 10549
 -->
