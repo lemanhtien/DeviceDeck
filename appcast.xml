@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.44</title>
+      <pubDate>Wed, 09 Dec 2026 09:27:29 GMT</pubDate>
+      <sparkle:version>202612091724</sparkle:version>
+      <sparkle:shortVersionString>1.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.44
+
+- **Recordings keep every frame (simulators, MCP and CLI):** `start_recording` now records each picture the simulator draws at its own time instead of holding the stream to 60 frames a second, and `stop_recording` reports how many frames were captured, skipped or lost.
+- **New MCP tool `analyze_recording`:** reads a recording and lists suspicious moments (hitches, one-frame flashes, blank frames, backward jumps) with timestamps, and can write those frames as PNG files so an agent only looks where something may be wrong.
+
+### Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications, or use **Check for Updates…** in the app.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.44.0/DeviceDeck.zip" length="27058048" type="application/octet-stream" sparkle:edSignature="6h040Kw8ENIENz9v2rPbwlTNAE3IxB10FvJo3DTu/AmcxrL0tcmve34XrJgowbgNvz2lBeWI+9bEVCUzwT7GCA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.43</title>
       <pubDate>Wed, 09 Dec 2026 08:29:07 GMT</pubDate>
       <sparkle:version>202612091626</sparkle:version>
@@ -153,6 +169,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ceFRnlT79uvBrpp4foNs3gnF4xb3Qo1gXUHLSi994k1As9MgRyLIMy544H9RHaXJ0bpn2GvWQzbI+w2FmV7uAQ==
-length: 10549
+edSignature: F+X3e75mZepa0myompK9yq3ONdUEu4Ln9R5/s5VPrkME5fxx0GcnGrsftjlY+jKOXNIhB4zYFIYxe2Ll8KKeCA==
+length: 11880
 -->
