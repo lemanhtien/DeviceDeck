@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Device Deck (company build)</title>
+    <link>https://github.com/lemanhtien/DeviceDeck</link>
+    <description>Device Deck (company build) updates</description>
+    <language>en</language>
+    <item>
+      <title>Device Deck 1.48</title>
+      <pubDate>Thu, 10 Dec 2026 06:01:58 GMT</pubDate>
+      <sparkle:version>202612101354</sparkle:version>
+      <sparkle:shortVersionString>1.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Device Deck 1.48 (company build)
+
+The same app as Device Deck 1.48, without whole-simulator network capture. Network capture on a simulator records the app you launch under capture; Android emulator capture is unchanged. This build updates only to later company builds.
+
+- **Network window:** JSON bodies open as indented, coloured text (Pretty, Raw and Tree views), more body types are formatted, and filtering, selection and large bodies are much faster.
+
+## Install
+
+Download `DeviceDeck-company.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.48.0-company/DeviceDeck-company.zip" length="27592859" type="application/octet-stream" sparkle:edSignature="9B11f5v2LMx1QyWWwD8+do7XduANuScKoHMGUtlmcgjfpCTypmmzjdzvgEeWkmgToC5mkPIm3tJ0Fv1fdX36Bw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: Y0IxlMffX/nQmomyFsXcTivT+vXzGz9mk/bsANiTc4yHtblnSJ3UlRKjf63VEDONWpXvqyfUqEqQZUj52jYOCQ==
+length: 1869
+-->
