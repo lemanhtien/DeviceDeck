@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.49</title>
+      <pubDate>Thu, 10 Dec 2026 15:06:59 GMT</pubDate>
+      <sparkle:version>202612102305</sparkle:version>
+      <sparkle:shortVersionString>1.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Faster, lighter streaming
+
+- **Simulators:** the app now shows a simulator's screen directly instead of encoding and decoding every frame. While a simulator animates at 60 fps, Device Deck uses about a sixth of the CPU it did, and the picture follows the simulator about 15 ms sooner. Colours now match Simulator.app (Display P3). The previous path remains as an automatic fallback.
+- **Unseen windows rest:** a stream whose windows are all closed, minimised, covered or hidden pauses after two seconds and resumes at once when you look again. Agents can still use the device meanwhile.
+- **iPhone Duo:** a still screen no longer costs CPU or drops a frame every second or so.
+- **Android emulators:** the stream is encoded at up to 1280 px on the long side, which roughly halves the emulator's CPU use and brings scrolling back to 60 fps. Screenshots are still full resolution.
+- **MCP server:** an idle server no longer wakes up dozens of times a second, and `screenshot`, `tap` and `list_elements` on a running simulator answer two to five times faster.
+- **Fixes:** a reconnect at the wrong moment could leave a stream with no picture; fixed.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.49.0/DeviceDeck.zip" length="28035092" type="application/octet-stream" sparkle:edSignature="QOBShtGOOLjbFTrZqYE9u92gNKiRlrZyOdBd49Ka1qqheczYTu/YfDBi5kNIrvpyP77C7pzuvD1yVSdgqV3JDw=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.48</title>
       <pubDate>Wed, 09 Dec 2026 16:15:58 GMT</pubDate>
       <sparkle:version>202612100013</sparkle:version>
@@ -235,6 +255,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U/jZZN6m5PqwUhOdnQ+pyPHS2IQzkbVyGqxU2ikOrSjDNusc4TbugpaV7EB2T1Ff/SBku00BF0OuC+DNPrTZDQ==
-length: 17315
+edSignature: 3296MiPt77Mr9vPfD5FQ6TrIZRgoM4HFcVbRVFM0wdFtcV+gR2kfdPmivXTPSP6O5qmOdgV4LIKXIivzp41mDQ==
+length: 19240
 -->
