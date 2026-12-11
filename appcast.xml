@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.50</title>
+      <pubDate>Fri, 11 Dec 2026 16:38:26 GMT</pubDate>
+      <sparkle:version>202612120036</sparkle:version>
+      <sparkle:shortVersionString>1.50</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Lean mode for simulators
+
+Switch off a simulator's background services to save memory and background CPU. In tests a freshly started iPhone simulator went from about 3.5 GB and 200 processes to about 1 GB and 70 at the Maximum level. It does not change how fast the screen draws.
+
+- **Per simulator, off by default:** right-click a simulator in the sidebar › **Lean Mode** › Off, Balanced or Maximum. A running simulator changes in about ten seconds without restarting; turning it off puts every service back.
+- **Balanced** keeps push, StoreKit, iCloud, Spotlight and Siri; Home Screen widgets show blank tiles. **Maximum** also turns those off: Spotlight finds nothing, and there is no push, StoreKit, iCloud, universal links or Siri. A "keep running" list lets you keep single features.
+- **New simulators:** Settings › Simulators sets the level for simulators Device Deck creates. Simulators you already have change only when you choose it for them.
+- **For agents:** the new `set_simulator_optimization` tool, and an `optimization` option on `start_simulator` and `create_simulator`. Requires iOS 18.5 or later simulators.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.50.0/DeviceDeck.zip" length="28342880" type="application/octet-stream" sparkle:edSignature="WQLyNrFxpIzFeix3tcSOJpotysLRj6AYfe0OKsLaO0WAaOqTu2EjMzp2QXaiyAeCjEGCC6TwBINN+vFNDjgcCA=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.49</title>
       <pubDate>Thu, 10 Dec 2026 15:06:59 GMT</pubDate>
       <sparkle:version>202612102305</sparkle:version>
@@ -255,6 +275,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3296MiPt77Mr9vPfD5FQ6TrIZRgoM4HFcVbRVFM0wdFtcV+gR2kfdPmivXTPSP6O5qmOdgV4LIKXIivzp41mDQ==
-length: 19240
+edSignature: 3B4oVSD5vTzMkQJcGz/sVQowJGdeoi9rfvfvCFU34PiP9Cvr+A26dPmQH4q9A/TK9aV8vbH3SmEUEU22F6zXCA==
+length: 21152
 -->
