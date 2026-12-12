@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.53</title>
+      <pubDate>Sat, 12 Dec 2026 10:54:35 GMT</pubDate>
+      <sparkle:version>202612121852</sparkle:version>
+      <sparkle:shortVersionString>1.53</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## AI agents use less than half the tokens
+
+- **Shorter answers for agents:** the MCP server now answers AI agents in a compact form. On a recorded app-testing session the same calls cost about 2.5 times fewer tokens.
+- **Screenshots at half scale by default**, with a line saying how image pixels map to screen points. Ask for `scale: 1` for the full image, or `region` / `ref` to get just one part of the screen at full detail.
+- **`batch` answers one line per step**, `list_elements` writes one short line per element, and `list_elements since=&lt;hash&gt;` returns only what changed. `filter` keeps the elements whose text matches.
+- **Shorter tool descriptions**, so the tool list itself takes less of the agent's context.
+- **Fixed:** `batch` with `then` was refused; `launch_app` now also accepts `app` for the bundle id.
+- **Want the previous output back?** Set `DEVICEDECK_OUTPUT=classic` for the MCP server (`DEVICEDECK_SCREENSHOT_SCALE=1` for full-size screenshots only). The Device Deck app and the command line are unchanged.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.53.0/DeviceDeck.zip" length="29555944" type="application/octet-stream" sparkle:edSignature="geTU2hGmBPXFneboOKdcEZ3RqzJM9+d0DhHBQsXScLKC30Rqc7rArQs4k0j726oggeHDOD+URebD8KwGlRNDAg=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.52</title>
       <pubDate>Sat, 12 Dec 2026 06:07:38 GMT</pubDate>
       <sparkle:version>202612121405</sparkle:version>
@@ -313,6 +333,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4CFHwK4XFNMk2XQ0RVMtaOd3qh6JTY+sssrvnttfFbfWyPsdJQUJRnuGq1vsz253X3LTUfrz65nf2TNSZN6NBw==
-length: 24855
+edSignature: WiWntSsAzsDIWNqex300rXLF+I4lGsyQbvkH6tpLa+ylY8xhfn0zCVWrYOzagnm5QzxYCORn5d+Xznc+LatbDA==
+length: 26669
 -->
