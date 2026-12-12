@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.52</title>
+      <pubDate>Sat, 12 Dec 2026 06:07:38 GMT</pubDate>
+      <sparkle:version>202612121405</sparkle:version>
+      <sparkle:shortVersionString>1.52</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## iPhones over Wi-Fi, even when the Mac doesn't list them
+
+- **A paired iPhone on your network now shows up without a cable** even when macOS doesn't list it over Wi-Fi, which happens for example when the phone uses a Private Wi-Fi Address on that network. Device Deck finds phones it already knows on the local network and connects to them directly.
+- **Nothing to set up in the usual case:** let Device Deck see the phone once on a cable; after that it appears as "Wi-Fi" whenever it is awake on the same network. macOS asks once to allow Device Deck on the local network: choose Allow.
+- **Set Up Wi-Fi…** (right-click the phone while it is on a cable) is only needed when "Show this iPhone when on Wi-Fi" is off in Finder. The phone may ask you to trust the Mac.
+- **Your Wi-Fi rules still apply:** a phone set to "USB Only" is never contacted over the network, and "Ask Before Connecting" still asks.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.52.0/DeviceDeck.zip" length="29514311" type="application/octet-stream" sparkle:edSignature="MW2LYuFw4umLDKUWOjQ8AARWTN2uhwHs6iqd0aSOJK6rHHBJk3K7yCcDRaO3Lz72h6GIHfCW49Odqi9uaBMlCg=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.51</title>
       <pubDate>Sat, 12 Dec 2026 04:15:43 GMT</pubDate>
       <sparkle:version>202612121211</sparkle:version>
@@ -295,6 +313,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: i2i9zDTRQbRW42PUXHLiHjV13AG1r4W18LblOpVVsYWmroD0GaEM2dw6q0PMuVv2k6lbcCufmqiHzAuqGtVzCg==
-length: 23171
+edSignature: 4CFHwK4XFNMk2XQ0RVMtaOd3qh6JTY+sssrvnttfFbfWyPsdJQUJRnuGq1vsz253X3LTUfrz65nf2TNSZN6NBw==
+length: 24855
 -->
