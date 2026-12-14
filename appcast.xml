@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.55</title>
+      <pubDate>Mon, 14 Dec 2026 08:33:02 GMT</pubDate>
+      <sparkle:version>202612141626</sparkle:version>
+      <sparkle:shortVersionString>1.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Send Clipboard works on simulators again
+
+- **Fixed: Send Clipboard (⌘V on the mirror) to an iOS Simulator** could report success while the simulator's clipboard stayed unchanged. It now sets the text reliably.
+- **Fixed for agents too:** `set_clipboard` and `get_clipboard` on a simulator use the same reliable path, including long, multi-line and emoji text.
+- **Works together with clipboard sync:** with sync on, Send Clipboard writes the text once and nothing bounces back to the Mac.
+- **More private console:** the app's console shows only the length of clipboard text, never the text itself.
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.55.0/DeviceDeck.zip" length="29734607" type="application/octet-stream" sparkle:edSignature="Xl8kJSP4G7pRJkbWfoC8Z9M7bpAwS2SUiOj4AHpF2a0mlzV4j5klB21792RGr3o20UhDlaEL1Gs0LWLABuGeDw=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.54</title>
       <pubDate>Mon, 14 Dec 2026 07:29:24 GMT</pubDate>
       <sparkle:version>202612141522</sparkle:version>
@@ -352,6 +370,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Xlex9e/+MO0cqhuz4XBdFn4liFoJKiJZTU33RlFQiymU/d9UBcuQfEUWuhJoEZOY6+v1xxMoSrJFOiQdtQbFBA==
-length: 28251
+edSignature: kh6sjja0Oj8iq4Qo3FZpq/UT85oRI26a4VvSLZeMyUhsEbfkaqMLiZKMUMfm2L4ATq5q65PKZa+K5fndh5ppBQ==
+length: 29631
 -->
