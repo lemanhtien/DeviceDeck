@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Device Deck updates</description>
     <language>en</language>
     <item>
+      <title>Device Deck 1.54</title>
+      <pubDate>Mon, 14 Dec 2026 07:29:24 GMT</pubDate>
+      <sparkle:version>202612141522</sparkle:version>
+      <sparkle:shortVersionString>1.54</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## The clipboard follows you between the Mac and simulators
+
+- **Copy in a simulator, paste on the Mac:** text copied in an iOS Simulator or Android emulator you are mirroring lands on the Mac clipboard right away.
+- **Copy on the Mac, paste in the device:** text copied on the Mac is ready to paste inside every mirrored simulator and emulator, with no extra step. iOS may show its own "Allow Paste" prompt the first time an app pastes it.
+- **Text only, and private items stay private:** clipboard items that password managers mark as concealed are never sent to a device.
+- **Real phones are never synced automatically.** For an iPhone or Android phone, Send Clipboard (⌘V on the mirror) works as before.
+- **On by default;** turn it off in Settings › "Sync clipboard with simulators and emulators".
+
+## Install
+
+Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. Requires macOS 26 on Apple silicon.</description>
+      <enclosure url="https://github.com/lemanhtien/DeviceDeck/releases/download/v1.54.0/DeviceDeck.zip" length="29674228" type="application/octet-stream" sparkle:edSignature="c1HHPQu+hGEvOW3Awxsm9Eps+KK6EP2vsrgYSXqzcwHmvHiUX/VgGI9DNmRo38H1sBVvgotM3EzSPdC6rZPMBw=="></enclosure>
+    </item>
+    <item>
       <title>Device Deck 1.53</title>
       <pubDate>Sat, 12 Dec 2026 10:54:35 GMT</pubDate>
       <sparkle:version>202612121852</sparkle:version>
@@ -333,6 +352,6 @@ Download `DeviceDeck.zip`, unzip it and move **Device Deck** to Applications. If
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WiWntSsAzsDIWNqex300rXLF+I4lGsyQbvkH6tpLa+ylY8xhfn0zCVWrYOzagnm5QzxYCORn5d+Xznc+LatbDA==
-length: 26669
+edSignature: Xlex9e/+MO0cqhuz4XBdFn4liFoJKiJZTU33RlFQiymU/d9UBcuQfEUWuhJoEZOY6+v1xxMoSrJFOiQdtQbFBA==
+length: 28251
 -->
